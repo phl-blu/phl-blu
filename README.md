@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on PokeGotchi and an Obsidian Math Formula Parser.<br>👯 I’m looking to collaborate on all projects Java, such as JavaFX, Swing, etc.<br>🤝 I’m looking for help with getting started and learning Python and LLMs.<br>🌱 I’m currently learning Springboot and GenAI Java frameworks.<br>💬 Ask me about my hobbies, my major, or anything in between!<br>⚡ Fun fact: I love boba, like to play Valorant, and am learning how to host my local AI Agent on a Raspberry Pi.
+🔭 I’m currently working on pls terminal and learning more about information retrieval.<br>👯 I’m looking to collaborate on all projects Java and Python, while learning deeper about Deep Learning and LLMs.<br>🌱 I’m currently learning Springboot and GenAI Java frameworks.<br>💬 Ask me about my hobbies, my major, or anything in between!<br>⚡ Fun fact: I love boba, like to play Valorant, and am learning how to host my local AI Agent on a Raspberry Pi.
 
 
 ## 🌐 Socials:
